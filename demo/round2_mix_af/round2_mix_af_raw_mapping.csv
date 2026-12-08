@@ -1,0 +1,685 @@
+raw_file_id,raw_file_name,sample_name,ion_mode,compound_id,compound_name
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,Pyrrole-3-carboxylic acid
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,3-Furoic acid
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,"3,4-Dehydro-DL-proline"
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,1-Methylhydantoin
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,5-Methylcytosine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,5-Aminoimidazole-4-carboxamide
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,2-Pyrrolidinone-5-carboxylic acid
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,Nicotinamide-N-Oxide
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,2-(4-Hydroxyphenyl)ethanol (Tyrosol)
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,5-(Hydroxymethyl)uracil
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,7-Methyladenine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,1-Methylhypoxanthine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,"4,6-Diamino-5-(formylamino)pyrimidine (FAPy-Adenine)"
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,4-Deoxypyridoxine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,"2,3-Dihydroxybenzoic acid"
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,5-Hydroxymethyl-6-methyluracil
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,1-Methylguanine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,7-Methylxanthine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,"3-(2,5-dioxoimidazolidin-4-yl)propanoic acid (Hydantoin-5-propionic acid)"
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,3-Indoleacetic acid
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,(-)-Cotinine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,(+/-)-Salsolinol
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,4-Pyridoxic acid
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,3-Indoleacrylic acid
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,5-Hydroxyindole-3-acetic acid
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,3-Indolebutyric acid
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,5-Acetylamino-6-amino-3-methyluracil Hydrate
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,2'-Deoxycytidine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,2'-Deoxyuridine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,2'-Deoxyinosine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,5-Methylcytidine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,3-O-Methyluridine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,D-Fructose 6-phosphate
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,8-Hydroxy-2'-deoxyguanosine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,"5,7,3,4'-Tetrahydroxyflavanone (Eriodictyol)"
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,(-)Epicatechin
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,13-OxoODE
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,5'-Deoxy-5'-(methylthio)adenosine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,7-Methylguanosine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,positive,,AMP (Adenosine 3'-Monophosphate)
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,Pyrrole-3-carboxylic acid
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,3-Furoic acid
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,"3,4-Dehydro-DL-proline"
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,1-Methylhydantoin
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,5-Methylcytosine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,5-Aminoimidazole-4-carboxamide
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,2-Pyrrolidinone-5-carboxylic acid
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,Nicotinamide-N-Oxide
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,2-(4-Hydroxyphenyl)ethanol (Tyrosol)
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,5-(Hydroxymethyl)uracil
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,7-Methyladenine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,1-Methylhypoxanthine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,"4,6-Diamino-5-(formylamino)pyrimidine (FAPy-Adenine)"
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,4-Deoxypyridoxine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,"2,3-Dihydroxybenzoic acid"
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,5-Hydroxymethyl-6-methyluracil
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,1-Methylguanine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,7-Methylxanthine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,"3-(2,5-dioxoimidazolidin-4-yl)propanoic acid (Hydantoin-5-propionic acid)"
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,3-Indoleacetic acid
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,(-)-Cotinine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,(+/-)-Salsolinol
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,4-Pyridoxic acid
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,3-Indoleacrylic acid
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,5-Hydroxyindole-3-acetic acid
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,3-Indolebutyric acid
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,5-Acetylamino-6-amino-3-methyluracil Hydrate
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,2'-Deoxycytidine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,2'-Deoxyuridine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,2'-Deoxyinosine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,5-Methylcytidine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,3-O-Methyluridine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,D-Fructose 6-phosphate
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,8-Hydroxy-2'-deoxyguanosine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,"5,7,3,4'-Tetrahydroxyflavanone (Eriodictyol)"
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,(-)Epicatechin
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,13-OxoODE
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,5'-Deoxy-5'-(methylthio)adenosine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,7-Methylguanosine
+,Mix_A_NCE25.mzXML,Mix_A_NCE25,negative,,AMP (Adenosine 3'-Monophosphate)
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,Pyrrole-3-carboxylic acid
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,3-Furoic acid
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,"3,4-Dehydro-DL-proline"
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,1-Methylhydantoin
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,5-Methylcytosine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,5-Aminoimidazole-4-carboxamide
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,2-Pyrrolidinone-5-carboxylic acid
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,Nicotinamide-N-Oxide
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,2-(4-Hydroxyphenyl)ethanol (Tyrosol)
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,5-(Hydroxymethyl)uracil
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,7-Methyladenine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,1-Methylhypoxanthine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,"4,6-Diamino-5-(formylamino)pyrimidine (FAPy-Adenine)"
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,4-Deoxypyridoxine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,"2,3-Dihydroxybenzoic acid"
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,5-Hydroxymethyl-6-methyluracil
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,1-Methylguanine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,7-Methylxanthine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,"3-(2,5-dioxoimidazolidin-4-yl)propanoic acid (Hydantoin-5-propionic acid)"
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,3-Indoleacetic acid
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,(-)-Cotinine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,(+/-)-Salsolinol
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,4-Pyridoxic acid
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,3-Indoleacrylic acid
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,5-Hydroxyindole-3-acetic acid
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,3-Indolebutyric acid
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,5-Acetylamino-6-amino-3-methyluracil Hydrate
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,2'-Deoxycytidine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,2'-Deoxyuridine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,2'-Deoxyinosine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,5-Methylcytidine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,3-O-Methyluridine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,D-Fructose 6-phosphate
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,8-Hydroxy-2'-deoxyguanosine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,"5,7,3,4'-Tetrahydroxyflavanone (Eriodictyol)"
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,(-)Epicatechin
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,13-OxoODE
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,5'-Deoxy-5'-(methylthio)adenosine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,7-Methylguanosine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,positive,,AMP (Adenosine 3'-Monophosphate)
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,Pyrrole-3-carboxylic acid
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,3-Furoic acid
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,"3,4-Dehydro-DL-proline"
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,1-Methylhydantoin
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,5-Methylcytosine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,5-Aminoimidazole-4-carboxamide
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,2-Pyrrolidinone-5-carboxylic acid
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,Nicotinamide-N-Oxide
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,2-(4-Hydroxyphenyl)ethanol (Tyrosol)
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,5-(Hydroxymethyl)uracil
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,7-Methyladenine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,1-Methylhypoxanthine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,"4,6-Diamino-5-(formylamino)pyrimidine (FAPy-Adenine)"
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,4-Deoxypyridoxine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,"2,3-Dihydroxybenzoic acid"
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,5-Hydroxymethyl-6-methyluracil
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,1-Methylguanine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,7-Methylxanthine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,"3-(2,5-dioxoimidazolidin-4-yl)propanoic acid (Hydantoin-5-propionic acid)"
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,3-Indoleacetic acid
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,(-)-Cotinine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,(+/-)-Salsolinol
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,4-Pyridoxic acid
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,3-Indoleacrylic acid
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,5-Hydroxyindole-3-acetic acid
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,3-Indolebutyric acid
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,5-Acetylamino-6-amino-3-methyluracil Hydrate
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,2'-Deoxycytidine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,2'-Deoxyuridine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,2'-Deoxyinosine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,5-Methylcytidine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,3-O-Methyluridine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,D-Fructose 6-phosphate
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,8-Hydroxy-2'-deoxyguanosine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,"5,7,3,4'-Tetrahydroxyflavanone (Eriodictyol)"
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,(-)Epicatechin
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,13-OxoODE
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,5'-Deoxy-5'-(methylthio)adenosine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,7-Methylguanosine
+,Mix_A_NCE50.mzXML,Mix_A_NCE50,negative,,AMP (Adenosine 3'-Monophosphate)
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,"N,N-Dimethylguanidine"
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,L-Serine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,Levulinic acid
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,cis-L-3-hydroxyproline
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,L-Ornithine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,L-Aspartic acid
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,N-methylnicotinamide
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,N-Formyl-L-proline
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,L-Glutamine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,N-Acetyl-DL-serine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,N-Acetyl-L-proline
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,L-Dihydroorotic acid
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,N-Acetyl-D-Valine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,L(-)-Carnitine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,N-Acetyl-D-cysteine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,N-alpha-acetyl-L-ornithine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,L(+)-Arginine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,N-epsilon-Dimethyl-L-lysine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,N-alpha-Acetyl-L-glutamine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,N-epsilon-acetyl-L-lysine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,N-epsilon-Triimethyl-L-lysine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,L-Tryptophanol
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,N-Phenylacetylglycine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,O-Hydroxyhippuric acid
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,L-Tryptophanamide
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,Mannoheptulopyranose (Mannoheptulose)
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,N-Acetyl-D-glucosamine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,L-Carnosine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,Resveratrol
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,5-Methyluridine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,8-Hydroxyadenosine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,AMP (Adenosine 5'-monophosphate)
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,positive,,"NADH (β-Nicotinamide adenine dinucleotide, reduced)"
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,"N,N-Dimethylguanidine"
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,L-Serine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,Levulinic acid
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,cis-L-3-hydroxyproline
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,L-Ornithine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,L-Aspartic acid
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,N-methylnicotinamide
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,N-Formyl-L-proline
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,L-Glutamine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,N-Acetyl-DL-serine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,N-Acetyl-L-proline
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,L-Dihydroorotic acid
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,N-Acetyl-D-Valine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,L(-)-Carnitine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,N-Acetyl-D-cysteine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,N-alpha-acetyl-L-ornithine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,L(+)-Arginine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,N-epsilon-Dimethyl-L-lysine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,N-alpha-Acetyl-L-glutamine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,N-epsilon-acetyl-L-lysine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,N-epsilon-Triimethyl-L-lysine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,L-Tryptophanol
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,N-Phenylacetylglycine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,O-Hydroxyhippuric acid
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,L-Tryptophanamide
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,Mannoheptulopyranose (Mannoheptulose)
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,N-Acetyl-D-glucosamine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,L-Carnosine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,Resveratrol
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,5-Methyluridine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,8-Hydroxyadenosine
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,AMP (Adenosine 5'-monophosphate)
+,Mix_B_NCE25.mzXML,Mix_B_NCE25,negative,,"NADH (β-Nicotinamide adenine dinucleotide, reduced)"
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,"N,N-Dimethylguanidine"
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,L-Serine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,Levulinic acid
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,cis-L-3-hydroxyproline
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,L-Ornithine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,L-Aspartic acid
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,N-methylnicotinamide
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,N-Formyl-L-proline
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,L-Glutamine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,N-Acetyl-DL-serine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,N-Acetyl-L-proline
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,L-Dihydroorotic acid
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,N-Acetyl-D-Valine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,L(-)-Carnitine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,N-Acetyl-D-cysteine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,N-alpha-acetyl-L-ornithine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,L(+)-Arginine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,N-epsilon-Dimethyl-L-lysine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,N-alpha-Acetyl-L-glutamine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,N-epsilon-acetyl-L-lysine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,N-epsilon-Triimethyl-L-lysine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,L-Tryptophanol
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,N-Phenylacetylglycine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,O-Hydroxyhippuric acid
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,L-Tryptophanamide
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,Mannoheptulopyranose (Mannoheptulose)
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,N-Acetyl-D-glucosamine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,L-Carnosine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,Resveratrol
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,5-Methyluridine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,8-Hydroxyadenosine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,AMP (Adenosine 5'-monophosphate)
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,positive,,"NADH (β-Nicotinamide adenine dinucleotide, reduced)"
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,"N,N-Dimethylguanidine"
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,L-Serine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,Levulinic acid
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,cis-L-3-hydroxyproline
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,L-Ornithine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,L-Aspartic acid
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,N-methylnicotinamide
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,N-Formyl-L-proline
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,L-Glutamine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,N-Acetyl-DL-serine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,N-Acetyl-L-proline
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,L-Dihydroorotic acid
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,N-Acetyl-D-Valine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,L(-)-Carnitine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,N-Acetyl-D-cysteine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,N-alpha-acetyl-L-ornithine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,L(+)-Arginine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,N-epsilon-Dimethyl-L-lysine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,N-alpha-Acetyl-L-glutamine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,N-epsilon-acetyl-L-lysine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,N-epsilon-Triimethyl-L-lysine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,L-Tryptophanol
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,N-Phenylacetylglycine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,O-Hydroxyhippuric acid
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,L-Tryptophanamide
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,Mannoheptulopyranose (Mannoheptulose)
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,N-Acetyl-D-glucosamine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,L-Carnosine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,Resveratrol
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,5-Methyluridine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,8-Hydroxyadenosine
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,AMP (Adenosine 5'-monophosphate)
+,Mix_B_NCE50.mzXML,Mix_B_NCE50,negative,,"NADH (β-Nicotinamide adenine dinucleotide, reduced)"
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,DL-Homocysteine thiolactone
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,"L-2,4-Diaminobutyric acid"
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Isethionic acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Dihydrothymine
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Glutaconic acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Deamino-Histidine
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,"Ectoine ((S)-2-Methyl-1,4,5,6-tetrahydropyrimidine-4-carboxylic acid)"
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,4-Guanidinobutyric acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,D(+)-Ribonic acid-γ-lactone
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Indole-2-carboxylic acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Iberin (3-Methylsulfinylpropyl isothiocyanate)
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Dihydroxyacetone phosphate
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Gabapentin
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Hexanoylglycine
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Dehydroascorbic acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,D(-)Mannitol
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Indole-3-propionic acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,DL-5-Hydroxytryptopan
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Flavone
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Inosine
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,"Glycitein (7,4'-Dihydroxy-6-methoxyisoflavone)"
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Hydroxy Tolbutamide
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Eicosapentanoic acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,dCTP (2'-Deoxycytidine 5'-triphosphate)
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,DL-Homocysteine thiolactone
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,"L-2,4-Diaminobutyric acid"
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Isethionic acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Dihydrothymine
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Glutaconic acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Deamino-Histidine
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,"Ectoine ((S)-2-Methyl-1,4,5,6-tetrahydropyrimidine-4-carboxylic acid)"
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,4-Guanidinobutyric acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,D(+)-Ribonic acid-γ-lactone
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Indole-2-carboxylic acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Iberin (3-Methylsulfinylpropyl isothiocyanate)
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Dihydroxyacetone phosphate
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Gabapentin
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Hexanoylglycine
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Dehydroascorbic acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,D(-)Mannitol
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Indole-3-propionic acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,DL-5-Hydroxytryptopan
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Flavone
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Inosine
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,"Glycitein (7,4'-Dihydroxy-6-methoxyisoflavone)"
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Hydroxy Tolbutamide
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Eicosapentanoic acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,dCTP (2'-Deoxycytidine 5'-triphosphate)
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,DL-Homocysteine thiolactone
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,"L-2,4-Diaminobutyric acid"
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Isethionic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Dihydrothymine
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Glutaconic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Deamino-Histidine
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,"Ectoine ((S)-2-Methyl-1,4,5,6-tetrahydropyrimidine-4-carboxylic acid)"
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,4-Guanidinobutyric acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,D(+)-Ribonic acid-γ-lactone
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Indole-2-carboxylic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Iberin (3-Methylsulfinylpropyl isothiocyanate)
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Dihydroxyacetone phosphate
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Gabapentin
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Hexanoylglycine
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Dehydroascorbic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,D(-)Mannitol
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Indole-3-propionic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,DL-5-Hydroxytryptopan
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Flavone
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Inosine
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,"Glycitein (7,4'-Dihydroxy-6-methoxyisoflavone)"
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Hydroxy Tolbutamide
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Eicosapentanoic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,dCTP (2'-Deoxycytidine 5'-triphosphate)
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,DL-Homocysteine thiolactone
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,"L-2,4-Diaminobutyric acid"
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Isethionic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Dihydrothymine
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Glutaconic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Deamino-Histidine
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,"Ectoine ((S)-2-Methyl-1,4,5,6-tetrahydropyrimidine-4-carboxylic acid)"
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,4-Guanidinobutyric acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,D(+)-Ribonic acid-γ-lactone
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Indole-2-carboxylic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Iberin (3-Methylsulfinylpropyl isothiocyanate)
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Dihydroxyacetone phosphate
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Gabapentin
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Hexanoylglycine
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Dehydroascorbic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,D(-)Mannitol
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Indole-3-propionic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,DL-5-Hydroxytryptopan
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Flavone
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Inosine
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,"Glycitein (7,4'-Dihydroxy-6-methoxyisoflavone)"
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Hydroxy Tolbutamide
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Eicosapentanoic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,dCTP (2'-Deoxycytidine 5'-triphosphate)
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Pyruvatoxime
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Pyrrole-2-carboxylic acid
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Succinic Acid
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Niacinamide
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Nicotinic acid
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Urocanic acid
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Trans-Cinnamic acid
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Nw-Acetylhistamine
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,p-Coumaric acid
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Pyridoxal
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Norharmane
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Pyridoxine
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Nα-Acetyl-L-asparagine
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,O-Phospho-L-Threonine
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Nα-Acetyl-arginine
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Salsolinol 1-carboxylic acid
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Pyridoxal 5'-phosphate
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Pyridoxamine-5'-phosphate
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Oleamide
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Orotidine
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Quercitin
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Phytosphingosine
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,TMP (Thymidine 5'-monophosphate)
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,NMN (β-Nicotinamide mononucleotide)
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Nicotinic acid mononucleotide
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,S-Nitroso-L-Glutathione
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,positive,,Ursodeoxycholic acid
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Pyruvatoxime
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Pyrrole-2-carboxylic acid
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Succinic Acid
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Niacinamide
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Nicotinic acid
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Urocanic acid
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Trans-Cinnamic acid
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Nw-Acetylhistamine
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,p-Coumaric acid
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Pyridoxal
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Norharmane
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Pyridoxine
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Nα-Acetyl-L-asparagine
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,O-Phospho-L-Threonine
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Nα-Acetyl-arginine
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Salsolinol 1-carboxylic acid
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Pyridoxal 5'-phosphate
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Pyridoxamine-5'-phosphate
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Oleamide
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Orotidine
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Quercitin
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Phytosphingosine
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,TMP (Thymidine 5'-monophosphate)
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,NMN (β-Nicotinamide mononucleotide)
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Nicotinic acid mononucleotide
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,S-Nitroso-L-Glutathione
+,Mix_D_NCE25.mzXML,Mix_D_NCE25,negative,,Ursodeoxycholic acid
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Pyruvatoxime
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Pyrrole-2-carboxylic acid
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Succinic Acid
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Niacinamide
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Nicotinic acid
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Urocanic acid
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Trans-Cinnamic acid
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Nw-Acetylhistamine
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,p-Coumaric acid
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Pyridoxal
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Norharmane
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Pyridoxine
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Nα-Acetyl-L-asparagine
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,O-Phospho-L-Threonine
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Nα-Acetyl-arginine
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Salsolinol 1-carboxylic acid
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Pyridoxal 5'-phosphate
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Pyridoxamine-5'-phosphate
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Oleamide
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Orotidine
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Quercitin
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Phytosphingosine
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,TMP (Thymidine 5'-monophosphate)
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,NMN (β-Nicotinamide mononucleotide)
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Nicotinic acid mononucleotide
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,S-Nitroso-L-Glutathione
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,positive,,Ursodeoxycholic acid
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Pyruvatoxime
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Pyrrole-2-carboxylic acid
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Succinic Acid
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Niacinamide
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Nicotinic acid
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Urocanic acid
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Trans-Cinnamic acid
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Nw-Acetylhistamine
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,p-Coumaric acid
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Pyridoxal
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Norharmane
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Pyridoxine
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Nα-Acetyl-L-asparagine
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,O-Phospho-L-Threonine
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Nα-Acetyl-arginine
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Salsolinol 1-carboxylic acid
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Pyridoxal 5'-phosphate
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Pyridoxamine-5'-phosphate
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Oleamide
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Orotidine
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Quercitin
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Phytosphingosine
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,TMP (Thymidine 5'-monophosphate)
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,NMN (β-Nicotinamide mononucleotide)
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Nicotinic acid mononucleotide
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,S-Nitroso-L-Glutathione
+,Mix_D_NCE50.mzXML,Mix_D_NCE50,negative,,Ursodeoxycholic acid
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,positive,,Acrylamide
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,positive,,Cis-Urocanic acid
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,positive,,Allantoic acid (Diureidoacetic acid)
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,positive,,Citric acid
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,positive,,D-Pantothenate
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,positive,,Cyclo(-His-Pro)
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,positive,,Coenzyme Q1 (Ubiquinone)
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,positive,,Arbutin
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,positive,,"Biochanin A (5,7-Dihydroxy-4'-methoxyisoflavone)"
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,positive,,Cinnabarinic acid (Cinnavalinic acid)
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,positive,,All-trans 4-Keto Retinoic acid
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,positive,,"cAMP (Adenosine 3',5'-cyclic monophosphate)"
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,positive,,Carnosic acid (from Rosmarinus officinalis)
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,positive,,"cGMP (Guanosine 3',5'-cyclic monophosphate)"
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,positive,,d-ribo Phytosphingosine 1-Phosphate
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,positive,,CTP (Cytidine-5'-triphosphate dihydrate)
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,negative,,Acrylamide
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,negative,,Cis-Urocanic acid
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,negative,,Allantoic acid (Diureidoacetic acid)
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,negative,,Citric acid
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,negative,,D-Pantothenate
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,negative,,Cyclo(-His-Pro)
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,negative,,Coenzyme Q1 (Ubiquinone)
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,negative,,Arbutin
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,negative,,"Biochanin A (5,7-Dihydroxy-4'-methoxyisoflavone)"
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,negative,,Cinnabarinic acid (Cinnavalinic acid)
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,negative,,All-trans 4-Keto Retinoic acid
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,negative,,"cAMP (Adenosine 3',5'-cyclic monophosphate)"
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,negative,,Carnosic acid (from Rosmarinus officinalis)
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,negative,,"cGMP (Guanosine 3',5'-cyclic monophosphate)"
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,negative,,d-ribo Phytosphingosine 1-Phosphate
+,Mix_E_NCE25.mzXML,Mix_E_NCE25,negative,,CTP (Cytidine-5'-triphosphate dihydrate)
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,positive,,Acrylamide
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,positive,,Cis-Urocanic acid
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,positive,,Allantoic acid (Diureidoacetic acid)
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,positive,,Citric acid
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,positive,,D-Pantothenate
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,positive,,Cyclo(-His-Pro)
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,positive,,Coenzyme Q1 (Ubiquinone)
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,positive,,Arbutin
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,positive,,"Biochanin A (5,7-Dihydroxy-4'-methoxyisoflavone)"
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,positive,,Cinnabarinic acid (Cinnavalinic acid)
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,positive,,All-trans 4-Keto Retinoic acid
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,positive,,"cAMP (Adenosine 3',5'-cyclic monophosphate)"
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,positive,,Carnosic acid (from Rosmarinus officinalis)
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,positive,,"cGMP (Guanosine 3',5'-cyclic monophosphate)"
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,positive,,d-ribo Phytosphingosine 1-Phosphate
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,positive,,CTP (Cytidine-5'-triphosphate dihydrate)
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,negative,,Acrylamide
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,negative,,Cis-Urocanic acid
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,negative,,Allantoic acid (Diureidoacetic acid)
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,negative,,Citric acid
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,negative,,D-Pantothenate
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,negative,,Cyclo(-His-Pro)
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,negative,,Coenzyme Q1 (Ubiquinone)
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,negative,,Arbutin
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,negative,,"Biochanin A (5,7-Dihydroxy-4'-methoxyisoflavone)"
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,negative,,Cinnabarinic acid (Cinnavalinic acid)
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,negative,,All-trans 4-Keto Retinoic acid
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,negative,,"cAMP (Adenosine 3',5'-cyclic monophosphate)"
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,negative,,Carnosic acid (from Rosmarinus officinalis)
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,negative,,"cGMP (Guanosine 3',5'-cyclic monophosphate)"
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,negative,,d-ribo Phytosphingosine 1-Phosphate
+,Mix_E_NCE50.mzXML,Mix_E_NCE50,negative,,CTP (Cytidine-5'-triphosphate dihydrate)
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,L-Threonine allo free
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,L-Hydroxyproline
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,L-Asparagine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,L-(+)-Lysine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,L-Glutamic acid 5-methyl ester
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,DL-o-Tyrosine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,L-Tyrosine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,N-alpha-acetyl-L-lysine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,N-Acetyl-L-Tyrosine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,Galactinol
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,Vitamin K1
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,"1,2,3,4-Tetrahydro-6,7-isoquinolinediol"
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,(+)-Catechin
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,1-Methyladenine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,N6-Methyladenine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,Xanthine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,7-methylguanine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,8-Hydroxy-2'-deoxyguanosine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,dGDP (2'-Deoxyguanosine-5'-monophosphate)
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,γ-Aminobutyric acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,4-Imidazoleacetic acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,2-Pyrrolidinone-5-carboxylic acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,Dimethylmalonic acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,1-Methyl-4-imidazoleacetic acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,4-Guanidinobutyric acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,2-Oxoglutaric acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,L-2-Aminoadipic acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,4-Pyridoxic acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,2-Methylhippuric acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,L-Alanylglycine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,positive,,L-glycyl-L-hydroxyproline (Gly-Hyp-OH)
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,L-Threonine allo free
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,L-Hydroxyproline
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,L-Asparagine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,L-(+)-Lysine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,L-Glutamic acid 5-methyl ester
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,DL-o-Tyrosine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,L-Tyrosine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,N-alpha-acetyl-L-lysine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,N-Acetyl-L-Tyrosine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,Galactinol
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,Vitamin K1
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,"1,2,3,4-Tetrahydro-6,7-isoquinolinediol"
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,(+)-Catechin
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,1-Methyladenine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,N6-Methyladenine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,Xanthine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,7-methylguanine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,8-Hydroxy-2'-deoxyguanosine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,dGDP (2'-Deoxyguanosine-5'-monophosphate)
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,γ-Aminobutyric acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,4-Imidazoleacetic acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,2-Pyrrolidinone-5-carboxylic acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,Dimethylmalonic acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,1-Methyl-4-imidazoleacetic acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,4-Guanidinobutyric acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,2-Oxoglutaric acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,L-2-Aminoadipic acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,4-Pyridoxic acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,2-Methylhippuric acid
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,L-Alanylglycine
+,Mix_F_NCE25.mzXML,Mix_F_NCE25,negative,,L-glycyl-L-hydroxyproline (Gly-Hyp-OH)
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,L-Threonine allo free
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,L-Hydroxyproline
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,L-Asparagine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,L-(+)-Lysine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,L-Glutamic acid 5-methyl ester
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,DL-o-Tyrosine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,L-Tyrosine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,N-alpha-acetyl-L-lysine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,N-Acetyl-L-Tyrosine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,Galactinol
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,Vitamin K1
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,"1,2,3,4-Tetrahydro-6,7-isoquinolinediol"
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,(+)-Catechin
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,1-Methyladenine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,N6-Methyladenine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,Xanthine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,7-methylguanine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,8-Hydroxy-2'-deoxyguanosine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,dGDP (2'-Deoxyguanosine-5'-monophosphate)
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,γ-Aminobutyric acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,4-Imidazoleacetic acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,2-Pyrrolidinone-5-carboxylic acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,Dimethylmalonic acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,1-Methyl-4-imidazoleacetic acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,4-Guanidinobutyric acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,2-Oxoglutaric acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,L-2-Aminoadipic acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,4-Pyridoxic acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,2-Methylhippuric acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,L-Alanylglycine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,positive,,L-glycyl-L-hydroxyproline (Gly-Hyp-OH)
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,L-Threonine allo free
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,L-Hydroxyproline
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,L-Asparagine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,L-(+)-Lysine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,L-Glutamic acid 5-methyl ester
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,DL-o-Tyrosine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,L-Tyrosine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,N-alpha-acetyl-L-lysine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,N-Acetyl-L-Tyrosine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,Galactinol
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,Vitamin K1
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,"1,2,3,4-Tetrahydro-6,7-isoquinolinediol"
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,(+)-Catechin
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,1-Methyladenine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,N6-Methyladenine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,Xanthine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,7-methylguanine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,8-Hydroxy-2'-deoxyguanosine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,dGDP (2'-Deoxyguanosine-5'-monophosphate)
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,γ-Aminobutyric acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,4-Imidazoleacetic acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,2-Pyrrolidinone-5-carboxylic acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,Dimethylmalonic acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,1-Methyl-4-imidazoleacetic acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,4-Guanidinobutyric acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,2-Oxoglutaric acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,L-2-Aminoadipic acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,4-Pyridoxic acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,2-Methylhippuric acid
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,L-Alanylglycine
+,Mix_F_NCE50.mzXML,Mix_F_NCE50,negative,,L-glycyl-L-hydroxyproline (Gly-Hyp-OH)

@@ -1,0 +1,11 @@
+name,metabolite_type,molecular_formula,exact_mass,reference_rt_min,supplier,cas_id,pubchem_cid,inchikey,smiles,hmdb_id,kegg_id,chebi_id,lipidmaps_id,purity_value,purity_unit,standard_storage_condition,solution_name,concentration_value,concentration_unit,solvent,preparation_date,solution_storage_condition,notes
+Inosine,standards,C10H12N4O5,268.0808,,,,,,,,,,,,,,,,,,,,
+Gabapentin,standards,C9H17NO2,171.1259,,,,,,,,,,,,,,,,,,,,
+Iberin (3-Methylsulfinylpropyl isothiocyanate),standards,C5H9NOS2,163.0126,,,,,,,,,,,,,,,,,,,,
+Hexanoylglycine,standards,C8H15NO3,173.1052,,,,,,,,,,,,,,,,,,,,
+Indole-2-carboxylic acid,standards,C9H7NO2,161.0477,,,,,,,,,,,,,,,,,,,,
+Indole-3-propionic acid,standards,C11H11NO2,189.079,,,,,,,,,,,,,,,,,,,,
+Hydroxy Tolbutamide,standards,C12H18N2O4S,286.0987,,,,,,,,,,,,,,,,,,,,
+"Glycitein (7,4'-Dihydroxy-6-methoxyisoflavone)",standards,C16H12O5,284.0685,,,,,,,,,,,,,,,,,,,,
+Flavone,standards,C15H10O2,222.0681,,,,,,,,,,,,,,,,,,,,
+Eicosapentanoic acid,standards,C20H30O2,302.2246,,,,,,,,,,,,,,,,,,,,

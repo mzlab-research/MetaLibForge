@@ -1,0 +1,48 @@
+Package: metaLibForge
+Type: Project
+Title: Evidence-Centered In-House LC-MS/MS Metabolomics Spectral Library Builder
+Version: 0.1.0
+Authors@R: c(
+    person("Zhanlong", "Mei", email = "meizhanlong@genomics.cn", role = c("aut", "cre")),
+    person("Maiqi", "Liu", role = "aut"),
+    person("Xun", "Lin", role = "aut"),
+    person("Lingyun", "Chen", role = "aut"),
+    person("Raobo", "Xu", role = "aut"),
+    person("Jin", "Zi", email = "zij@genomics.cn", role = "aut")
+  )
+Description: A modular R Shiny application for building evidence-centered,
+    project-specific in-house LC-MS/MS metabolomics spectral libraries with
+    method locking, field-level provenance, fragment-explainability-guided peak
+    curation, internal-standard retention time alignment, and auditable MS2
+    refinement.
+License: MIT + file LICENSE
+URL: https://github.com/mzlab-research/MetaLibForge
+BugReports: https://github.com/mzlab-research/MetaLibForge/issues
+Encoding: UTF-8
+Depends: R (>= 4.4.0)
+Imports:
+    bslib,
+    curl,
+    DBI,
+    digest,
+    DT,
+    future,
+    httr2,
+    fs,
+    jsonlite,
+    MetaboCoreUtils,
+    MsExperiment,
+    mzR,
+    plotly,
+    promises,
+    RMassBank,
+    RSQLite,
+    shiny,
+    xcms,
+    yaml
+Suggests:
+    S4Vectors,
+    readxl,
+    testthat (>= 3.0.0),
+    writexl
+Config/testthat/edition: 3

@@ -1,0 +1,11 @@
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+.Rproj.user/
+app_data/
+tests/testthat/_snaps/
+demo/database_construction/
+renv/library/
+
+

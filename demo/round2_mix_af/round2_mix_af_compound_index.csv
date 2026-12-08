@@ -1,0 +1,168 @@
+lab_id,mix,upload_name,source_name,formula,exact_mass,rt_sec,rt_min,is_anchor
+RPLC_1,Mix_A,Pyrrole-3-carboxylic acid,Pyrrole-3-carboxylic acid,C5H5NO2,111.032,42.0,0.7,False
+RPLC_2,Mix_A,3-Furoic acid,3-Furoic acid,C5H4O3,112.016,60.0,1.0,False
+RPLC_3,Mix_A,"3,4-Dehydro-DL-proline","3,4-Dehydro-DL-proline",C5H7NO2,113.0477,30.0,0.5,False
+RPLC_4,Mix_A,1-Methylhydantoin,1-Methylhydantoin,C4H6N2O2,114.0429,30.0,0.5,False
+RPLC_5,Mix_A,5-Methylcytosine,5-Methylcytosine,C5H7N3O,125.0589,30.0,0.5,False
+RPLC_6,Mix_A,5-Aminoimidazole-4-carboxamide,5-Aminoimidazole-4-carboxamide,C4H6N4O,126.0542,30.0,0.5,False
+RPLC_7,Mix_A,2-Pyrrolidinone-5-carboxylic acid,2-Pyrrolidinone-5-carboxylic acid,C5H7NO3,129.0426,33.0,0.55,False
+RPLC_8,Mix_A,Nicotinamide-N-Oxide,Nicotinamide-N-Oxide,C6H6N2O2,138.0429,33.0,0.55,False
+RPLC_9,Mix_A,2-(4-Hydroxyphenyl)ethanol (Tyrosol),2-(4-Hydroxyphenyl)ethanol (Tyrosol),C8H10O2,138.0681,95.4,1.59,False
+RPLC_10,Mix_A,5-(Hydroxymethyl)uracil,5-(Hydroxymethyl)uracil,C5H6N2O3,142.0378,73.2,1.22,False
+RPLC_11,Mix_A,7-Methyladenine,7-Methyladenine,C6H7N5,149.0701,48.0,0.8,False
+RPLC_12,Mix_A,1-Methylhypoxanthine,1-Methylhypoxanthine,C6H6N4O,150.0542,73.2,1.22,False
+RPLC_13,Mix_A,"4,6-Diamino-5-(formylamino)pyrimidine (FAPy-Adenine)","4,6-Diamino-5-(formylamino)pyrimidine (FAPy-Adenine)",C5H7N5O,153.0651,33.0,0.55,False
+RPLC_14,Mix_A,4-Deoxypyridoxine,4-Deoxypyridoxine,C8H11NO2,153.079,33.0,0.55,False
+RPLC_15,Mix_A,"2,3-Dihydroxybenzoic acid","2,3-Dihydroxybenzoic acid",C7H6O4,154.0266,78.6,1.31,False
+RPLC_16,Mix_A,5-Hydroxymethyl-6-methyluracil,5-Hydroxymethyl-6-methyluracil,C6H8N2O3,156.0535,33.0,0.55,False
+RPLC_17,Mix_A,1-Methylguanine,1-Methylguanine,C6H7N5O,165.0651,58.2,0.97,False
+RPLC_18,Mix_A,7-Methylxanthine,7-Methylxanthine,C6H6N4O2,166.0491,574.8,9.58,False
+RPLC_19,Mix_A,"3-(2,5-dioxoimidazolidin-4-yl)propanoic acid (Hydantoin-5-propionic acid)","3-(2,5-dioxoimidazolidin-4-yl)propanoic acid (Hydantoin-5-propionic acid)",C6H8N2O4,172.0484,33.0,0.55,False
+RPLC_20,Mix_A,3-Indoleacetic acid,3-Indoleacetic acid,C10H9NO2,175.0633,217.2,3.62,False
+RPLC_21,Mix_A,(-)-Cotinine,(-)-Cotinine,C10H12N2O,176.095,170.4,2.84,False
+RPLC_22,Mix_A,(+/-)-Salsolinol,(+/-)-Salsolinol,C10H13NO2,179.0946,33.0,0.55,False
+RPLC_23,Mix_A,4-Pyridoxic acid,4-Pyridoxic acid,C8H9NO4,183.0532,54.6,0.91,False
+RPLC_24,Mix_A,3-Indoleacrylic acid,3-Indoleacrylic acid,C11H9NO2,187.0633,321.6,5.36,False
+RPLC_25,Mix_A,5-Hydroxyindole-3-acetic acid,5-Hydroxyindole-3-acetic acid,C10H9NO3,191.0582,111.6,1.86,False
+RPLC_26,Mix_A,3-Indolebutyric acid,3-Indolebutyric acid,C12H13NO2,203.0946,336.6,5.61,False
+RPLC_27,Mix_A,5-Acetylamino-6-amino-3-methyluracil Hydrate,5-Acetylamino-6-amino-3-methyluracil Hydrate,C7H12N4O4,216.0859,170.4,2.84,False
+RPLC_28,Mix_A,2'-Deoxycytidine,2'-Deoxycytidine,C9H13N3O4,227.0906,33.0,0.55,False
+RPLC_29,Mix_A,2'-Deoxyuridine,2'-Deoxyuridine,C9H12N2O5,228.0746,43.2,0.72,True
+RPLC_30,Mix_A,2'-Deoxyinosine,2'-Deoxyinosine,C10H12N4O4,252.0859,66.0,1.1,False
+RPLC_31,Mix_A,5-Methylcytidine,5-Methylcytidine,C10H15N3O5,257.1012,33.0,0.55,False
+RPLC_32,Mix_A,3-O-Methyluridine,3-O-Methyluridine,C10H14N2O6,258.0852,52.8,0.88,False
+RPLC_33,Mix_A,D-Fructose 6-phosphate,D-Fructose 6-phosphate,C6H13O9P,260.0297,33.0,0.55,False
+RPLC_34,Mix_A,8-Hydroxy-2'-deoxyguanosine,8-Hydroxy-2'-deoxyguanosine,C10H13N5O5,283.0917,111.6,1.86,False
+RPLC_35,Mix_A,"5,7,3,4'-Tetrahydroxyflavanone (Eriodictyol)","5,7,3,4'-Tetrahydroxyflavanone (Eriodictyol)",C15H12O6,288.0634,346.2,5.77,False
+RPLC_36,Mix_A,(-)Epicatechin,(-)Epicatechin,C15H14O6,290.079,212.4,3.54,False
+RPLC_37,Mix_A,13-OxoODE,13-OxoODE,C18H30O3,294.2195,581.4,9.69,False
+RPLC_38,Mix_A,5'-Deoxy-5'-(methylthio)adenosine,5'-Deoxy-5'-(methylthio)adenosine,C11H15N5O3S,297.0896,249.0,4.15,False
+RPLC_39,Mix_A,7-Methylguanosine,7-Methylguanosine,C11H15N5O5,297.1073,33.0,0.55,False
+RPLC_40,Mix_A,AMP (Adenosine 3'-Monophosphate),AMP (Adenosine 3'-Monophosphate),C10H14N5O7P,347.0631,71.4,1.19,False
+RPLC_41,Mix_B,"N,N-Dimethylguanidine","N,N-Dimethylguanidine",C3H9N3,87.0796,33.0,0.55,False
+RPLC_42,Mix_B,L-Serine,L-Serine,C3H7NO3,105.0426,33.0,0.55,False
+RPLC_43,Mix_B,Levulinic acid,Levulinic acid,C5H8O3,116.0473,39.6,0.66,False
+RPLC_44,Mix_B,cis-L-3-hydroxyproline,cis-L-3-hydroxyproline,C5H9NO3 ,131.0582,34.8,0.58,False
+RPLC_45,Mix_B,L-Ornithine,L-Ornithine,C5H12N2O2,132.0899,33.0,0.55,False
+RPLC_46,Mix_B,L-Aspartic acid,L-Aspartic acid,C4H7NO4,133.0375,33.0,0.55,False
+RPLC_47,Mix_B,N-methylnicotinamide,N-methylnicotinamide,C7H8N2O,136.0637,103.8,1.73,False
+RPLC_48,Mix_B,N-Formyl-L-proline,N-Formyl-L-proline,C6H9NO3,143.0582,39.6,0.66,False
+RPLC_49,Mix_B,L-Glutamine,L-Glutamine,C5H10N2O3,146.0691,33.0,0.55,False
+RPLC_50,Mix_B,N-Acetyl-DL-serine,N-Acetyl-DL-serine,C5H9NO4,147.0532,33.0,0.55,False
+RPLC_51,Mix_B,N-Acetyl-L-proline,N-Acetyl-L-proline,C7H11NO3,157.0739,60.0,1.0,True
+RPLC_52,Mix_B,L-Dihydroorotic acid,L-Dihydroorotic acid,C5H6N2O4,158.0328,33.0,0.55,False
+RPLC_53,Mix_B,N-Acetyl-D-Valine,N-Acetyl-D-Valine,C7H13NO3,159.0895,76.8,1.28,False
+RPLC_54,Mix_B,L(-)-Carnitine,L(-)-Carnitine,C7H15NO3,161.1052,33.0,0.55,False
+RPLC_55,Mix_B,N-Acetyl-D-cysteine,N-Acetyl-D-cysteine,C5H9NO3S,163.0303,33.0,0.55,False
+RPLC_56,Mix_B,N-alpha-acetyl-L-ornithine,N-alpha-acetyl-L-ornithine,C7H14N2O3,174.1004,33.0,0.55,False
+RPLC_57,Mix_B,L(+)-Arginine,L(+)-Arginine,C6H14N4O2,174.1117,33.0,0.55,False
+RPLC_58,Mix_B,N-epsilon-Dimethyl-L-lysine,N-epsilon-Dimethyl-L-lysine,C8H18N2O2,174.1368,33.0,0.55,False
+RPLC_59,Mix_B,N-alpha-Acetyl-L-glutamine,N-alpha-Acetyl-L-glutamine,C7H12N2O4,188.0797,33.0,0.55,False
+RPLC_60,Mix_B,N-epsilon-acetyl-L-lysine,N-epsilon-acetyl-L-lysine,C8H16N2O3,188.1161,33.0,0.55,False
+RPLC_61,Mix_B,N-epsilon-Triimethyl-L-lysine,N-epsilon-Triimethyl-L-lysine,C9H20N2O2,188.1525,33.0,0.55,False
+RPLC_62,Mix_B,L-Tryptophanol,L-Tryptophanol,C11H14N2O,190.1106,36.6,0.61,False
+RPLC_63,Mix_B,N-Phenylacetylglycine,N-Phenylacetylglycine,C10H11NO3,193.0739,146.4,2.44,True
+RPLC_64,Mix_B,O-Hydroxyhippuric acid,O-Hydroxyhippuric acid,C9H9NO4,195.0532,181.2,3.02,True
+RPLC_65,Mix_B,L-Tryptophanamide,L-Tryptophanamide,C11H13N3O,203.1059,33.0,0.55,False
+RPLC_66,Mix_B,Mannoheptulopyranose (Mannoheptulose),Mannoheptulopyranose (Mannoheptulose),C7H14O7,210.074,275.4,4.59,False
+RPLC_67,Mix_B,N-Acetyl-D-glucosamine,N-Acetyl-D-glucosamine,C8H15NO6,221.0899,34.8,0.58,False
+RPLC_68,Mix_B,L-Carnosine,L-Carnosine,C9H14N4O3,226.1066,33.0,0.55,False
+RPLC_69,Mix_B,Resveratrol,Resveratrol,C14H12O3,228.0786,325.8,5.43,True
+RPLC_70,Mix_B,5-Methyluridine,5-Methyluridine,C10H14N2O6,258.0852,49.8,0.83,False
+RPLC_71,Mix_B,8-Hydroxyadenosine,8-Hydroxyadenosine,C10H13N5O5,283.0917,110.4,1.84,False
+RPLC_72,Mix_B,AMP (Adenosine 5'-monophosphate),AMP (Adenosine 5'-monophosphate),C10H14N5O7P,347.0631,43.2,0.72,False
+RPLC_73,Mix_B,"NADH (β-Nicotinamide adenine dinucleotide, reduced)","NADH (β-Nicotinamide adenine dinucleotide, reduced)",C21H29N7O14P2,665.1248,181.8,3.03,False
+RPLC_74,Mix_C,DL-Homocysteine thiolactone,DL-Homocysteine thiolactone,C4H7NOS,117.0248,34.8,0.58,False
+RPLC_75,Mix_C,"L-2,4-Diaminobutyric acid","L-2,4-Diaminobutyric acid",C4H10N2O2,118.0742,33.0,0.55,False
+RPLC_76,Mix_C,Isethionic acid,Isethionic acid,C2H6O4S,125.9987,33.0,0.55,False
+RPLC_77,Mix_C,Dihydrothymine,Dihydrothymine,C5H8N2O2,128.0586,38.4,0.64,False
+RPLC_78,Mix_C,Glutaconic acid,Glutaconic acid,C5H6O4,130.0266,39.6,0.66,False
+RPLC_79,Mix_C,Deamino-Histidine,Deamino-Histidine,C6H8N2O2,140.0586,34.8,0.58,False
+RPLC_80,Mix_C,"Ectoine ((S)-2-Methyl-1,4,5,6-tetrahydropyrimidine-4-carboxylic acid)","Ectoine ((S)-2-Methyl-1,4,5,6-tetrahydropyrimidine-4-carboxylic acid)",C6H10N2O2,142.0742,33.0,0.55,False
+RPLC_81,Mix_C,4-Guanidinobutyric acid,4-Guanidinobutyric acid,C5H11N3O2,145.0851,33.0,0.55,False
+RPLC_82,Mix_C,D(+)-Ribonic acid-γ-lactone,D(+)-Ribonic acid-γ-lactone,C5H8O5,148.0372,33.0,0.55,False
+RPLC_83,Mix_C,Indole-2-carboxylic acid,Indole-2-carboxylic acid,C9H7NO2,161.0477,269.4,4.49,True
+RPLC_84,Mix_C,Iberin (3-Methylsulfinylpropyl isothiocyanate),Iberin (3-Methylsulfinylpropyl isothiocyanate),C5H9NOS2,163.0126,158.4,2.64,False
+RPLC_85,Mix_C,Dihydroxyacetone phosphate,Dihydroxyacetone phosphate,C3H7O6P,169.998,36.6,0.61,False
+RPLC_86,Mix_C,Gabapentin,Gabapentin,C9H17NO2,171.1259,53.4,0.89,False
+RPLC_87,Mix_C,Hexanoylglycine,Hexanoylglycine,C8H15NO3,173.1052,217.8,3.63,False
+RPLC_88,Mix_C,Dehydroascorbic acid,Dehydroascorbic acid,C6H6O6,174.0164,33.0,0.55,False
+RPLC_89,Mix_C,D(-)Mannitol,D(-)Mannitol,C6H14O6,182.079,33.0,0.55,False
+RPLC_90,Mix_C,Indole-3-propionic acid,Indole-3-propionic acid,C11H11NO2,189.079,291.0,4.85,False
+RPLC_91,Mix_C,DL-5-Hydroxytryptopan,DL-5-Hydroxytryptopan,C11H12N2O3,220.0848,34.8,0.58,False
+RPLC_92,Mix_C,Flavone,Flavone,C15H10O2,222.0681,490.8,8.18,False
+RPLC_93,Mix_C,Inosine,Inosine,C10H12N4O5,268.0808,48.0,0.8,False
+RPLC_94,Mix_C,"Glycitein (7,4'-Dihydroxy-6-methoxyisoflavone)","Glycitein (7,4'-Dihydroxy-6-methoxyisoflavone)",C16H12O5,284.0685,397.2,6.62,True
+RPLC_95,Mix_C,Hydroxy Tolbutamide,Hydroxy Tolbutamide,C12H18N2O4S,286.0987,311.4,5.19,False
+RPLC_96,Mix_C,Eicosapentanoic acid,Eicosapentanoic acid,C20H30O2,302.2246,615.0,10.25,True
+RPLC_97,Mix_C,dCTP (2'-Deoxycytidine 5'-triphosphate),dCTP (2'-Deoxycytidine 5'-triphosphate),C9H16N3O13P3,466.9896,269.4,4.49,False
+RPLC_98,Mix_D,Pyruvatoxime,Pyruvatoxime,C3H5NO3,103.026944,33.0,0.55,False
+RPLC_99,Mix_D,Pyrrole-2-carboxylic acid,Pyrrole-2-carboxylic acid,C5H5NO2,111.032029,51.6,0.86,False
+RPLC_100,Mix_D,Succinic Acid,Succinic Acid,C4H6O4,118.02661,33.0,0.55,False
+RPLC_101,Mix_D,Niacinamide,Niacinamide,C6H6N2O,122.048013,55.2,0.92,False
+RPLC_102,Mix_D,Nicotinic acid,Nicotinic acid,C6H5NO2,123.032029,33.0,0.55,False
+RPLC_103,Mix_D,Urocanic acid,Urocanic acid,C6H6N2O2,138.042928,33.0,0.55,False
+RPLC_104,Mix_D,Trans-Cinnamic acid,Trans-Cinnamic acid,C9H8O2,148.05243,310.8,5.18,False
+RPLC_105,Mix_D,Nw-Acetylhistamine,Nw-Acetylhistamine,C7H11N3O,153.090212,33.0,0.55,False
+RPLC_106,Mix_D,p-Coumaric acid,p-Coumaric acid,C9H8O3,164.047345,237.0,3.95,False
+RPLC_107,Mix_D,Pyridoxal,Pyridoxal,C8H9NO3,167.058244,60.0,1.0,False
+RPLC_108,Mix_D,Norharmane,Norharmane,C11H8N2,168.068748,190.2,3.17,False
+RPLC_109,Mix_D,Pyridoxine,Pyridoxine,C8H11NO3,169.0738932,33.0,0.55,False
+RPLC_110,Mix_D,Nα-Acetyl-L-asparagine,Nα-Acetyl-L-asparagine,C6H10N2O4,174.064058,33.0,0.55,False
+RPLC_111,Mix_D,O-Phospho-L-Threonine,O-Phospho-L-Threonine,C4H10NO6P,199.024577,33.0,0.55,False
+RPLC_112,Mix_D,Nα-Acetyl-arginine,Nα-Acetyl-arginine,C8H16N4O3,216.122241,33.0,0.55,False
+RPLC_113,Mix_D,Salsolinol 1-carboxylic acid,Salsolinol 1-carboxylic acid,C11H13NO4,223.084459,33.0,0.55,False
+RPLC_114,Mix_D,Pyridoxal 5'-phosphate,Pyridoxal 5'-phosphate,C8H10NO6P,247.024577,43.2,0.72,False
+RPLC_115,Mix_D,Pyridoxamine-5'-phosphate,Pyridoxamine-5'-phosphate,C8H13N2O5P,248.056211,33.0,0.55,False
+RPLC_116,Mix_D,Oleamide,Oleamide,C18H35NO,281.271864,631.8,10.53,False
+RPLC_117,Mix_D,Orotidine,Orotidine,C10H12N2O8,288.059368,33.0,0.55,False
+RPLC_118,Mix_D,Quercitin,Quercitin,C15H10O7,302.042654,393.6,6.56,False
+RPLC_119,Mix_D,Phytosphingosine,Phytosphingosine,C18H39NO3,317.292994,485.4,8.09,False
+RPLC_120,Mix_D,TMP (Thymidine 5'-monophosphate),TMP (Thymidine 5'-monophosphate),C10H15N2O8P,322.056606,49.8,0.83,False
+RPLC_121,Mix_D,NMN (β-Nicotinamide mononucleotide),NMN (β-Nicotinamide mononucleotide),C11H15N2O8P,334.056606,33.0,0.55,False
+RPLC_122,Mix_D,Nicotinic acid mononucleotide,Nicotinic acid mononucleotide,C11H14NO9P,335.040622,33.0,0.55,False
+RPLC_123,Mix_D,S-Nitroso-L-Glutathione,S-Nitroso-L-Glutathione,C10H16N4O7S,336.073973,33.0,0.55,False
+RPLC_124,Mix_D,Ursodeoxycholic acid,Ursodeoxycholic acid,C24H40O4,392.29266,543.6,9.06,False
+RPLC_125,Mix_E,Acrylamide,Acrylamide,C3H5NO,71.037114,33.0,0.55,False
+RPLC_126,Mix_E,Cis-Urocanic acid,Cis-Urocanic acid,C6H6N2O2,138.042928,33.0,0.55,False
+RPLC_127,Mix_E,Allantoic acid (Diureidoacetic acid),Allantoic acid (Diureidoacetic acid),C4H8N4O4,176.054556,33.0,0.55,False
+RPLC_128,Mix_E,Citric acid,Citric acid,C6H8O7,192.027005,36.0,0.6,False
+RPLC_129,Mix_E,D-Pantothenate,D-Pantothenate,C9H16NO5,218.102849,320.4,5.34,False
+RPLC_130,Mix_E,Cyclo(-His-Pro),Cyclo(-His-Pro),C11H14N4O2,234.111676,33.0,0.55,False
+RPLC_131,Mix_E,Coenzyme Q1 (Ubiquinone),Coenzyme Q1 (Ubiquinone),C14H18O4,250.12051,486.0,8.1,False
+RPLC_132,Mix_E,Arbutin,Arbutin,C12H16O7,272.089605,36.0,0.6,False
+RPLC_133,Mix_E,"Biochanin A (5,7-Dihydroxy-4'-methoxyisoflavone)","Biochanin A (5,7-Dihydroxy-4'-methoxyisoflavone)",C16H12O5,284.068475,472.8,7.88,False
+RPLC_134,Mix_E,Cinnabarinic acid (Cinnavalinic acid),Cinnabarinic acid (Cinnavalinic acid),C14H8N2O6,300.038238,378.6,6.31,False
+RPLC_135,Mix_E,All-trans 4-Keto Retinoic acid,All-trans 4-Keto Retinoic acid,C20H26O3,314.188195,576.6,9.61,False
+RPLC_136,Mix_E,"cAMP (Adenosine 3',5'-cyclic monophosphate)","cAMP (Adenosine 3',5'-cyclic monophosphate)",C10H12N5O6P,329.052523,119.4,1.99,False
+RPLC_137,Mix_E,Carnosic acid (from Rosmarinus officinalis),Carnosic acid (from Rosmarinus officinalis),C20H28O4,332.19876,555.0,9.25,False
+RPLC_138,Mix_E,"cGMP (Guanosine 3',5'-cyclic monophosphate)","cGMP (Guanosine 3',5'-cyclic monophosphate)",C10H12N5O7P,345.047437,75.6,1.26,False
+RPLC_139,Mix_E,d-ribo Phytosphingosine 1-Phosphate,d-ribo Phytosphingosine 1-Phosphate,C18H40NO6P,397.259327,555.0,9.25,False
+RPLC_140,Mix_E,CTP (Cytidine-5'-triphosphate dihydrate),CTP (Cytidine-5'-triphosphate dihydrate),C9H20N3O16P3,519.005651,75.6,1.26,False
+RPLC_141,Mix_F,L-Threonine allo free,L-Threonine allo free,C4H9NO3,119.058244,33.0,0.55,False
+RPLC_142,Mix_F,L-Hydroxyproline,L-Hydroxyproline,C5H9NO3,131.058244,33.0,0.55,False
+RPLC_143,Mix_F,L-Asparagine,L-Asparagine,C4H8N2O3,132.053493,33.0,0.55,False
+RPLC_144,Mix_F,L-(+)-Lysine,L-(+)-Lysine,C6H14N2O2,146.105528,33.0,0.55,False
+RPLC_145,Mix_F,L-Glutamic acid 5-methyl ester,L-Glutamic acid 5-methyl ester,C6H11NO4,161.068808,33.0,0.55,False
+RPLC_146,Mix_F,DL-o-Tyrosine,DL-o-Tyrosine,C9H11NO3,181.073894,33.0,0.55,False
+RPLC_147,Mix_F,L-Tyrosine,L-Tyrosine,C9H11NO3,181.073894,33.0,0.55,False
+RPLC_148,Mix_F,N-alpha-acetyl-L-lysine,N-alpha-acetyl-L-lysine,C8H16N2O3,188.116093,33.0,0.55,False
+RPLC_149,Mix_F,N-Acetyl-L-Tyrosine,N-Acetyl-L-Tyrosine,C11H13NO4,223.084459,127.8,2.13,False
+RPLC_150,Mix_F,Galactinol,Galactinol,C12H22O11,342.116215,34.8,0.58,False
+RPLC_151,Mix_F,Vitamin K1,Vitamin K1,C31H46O2,450.34978,679.2,11.32,False
+RPLC_152,Mix_F,"1,2,3,4-Tetrahydro-6,7-isoquinolinediol","1,2,3,4-Tetrahydro-6,7-isoquinolinediol",C9H11NO2,165.078979,33.0,0.55,False
+RPLC_153,Mix_F,(+)-Catechin,(+)-Catechin,C15H14O6,290.07904,174.6,2.91,False
+RPLC_154,Mix_F,1-Methyladenine,1-Methyladenine,C6H7N5,149.070145,119.4,1.99,False
+RPLC_155,Mix_F,N6-Methyladenine,N6-Methyladenine,C6H7N5,149.070145,119.4,1.99,False
+RPLC_156,Mix_F,Xanthine,Xanthine,C5H4N4O2,152.033426,45.0,0.75,False
+RPLC_157,Mix_F,7-methylguanine,7-methylguanine,C6H7N5O,165.06506,73.8,1.23,False
+RPLC_159,Mix_F,dGDP (2'-Deoxyguanosine-5'-monophosphate),dGDP (2'-Deoxyguanosine-5'-monophosphate),C10H14N5O7P,347.063088,55.2,0.92,False
+RPLC_160,Mix_F,γ-Aminobutyric acid,γ-Aminobutyric acid,C4H9NO2,103.063329,33.0,0.55,False
+RPLC_161,Mix_F,4-Imidazoleacetic acid,4-Imidazoleacetic acid,C5H6N2O2,126.042928,33.0,0.55,False
+RPLC_163,Mix_F,Dimethylmalonic acid,Dimethylmalonic acid,C5H8O4,132.04226,39.6,0.66,False
+RPLC_164,Mix_F,1-Methyl-4-imidazoleacetic acid,1-Methyl-4-imidazoleacetic acid,C6H8N2O2,140.058578,33.0,0.55,False
+RPLC_167,Mix_F,2-Oxoglutaric acid,2-Oxoglutaric acid,C5H6O5,146.021525,33.0,0.55,False
+RPLC_168,Mix_F,L-2-Aminoadipic acid,L-2-Aminoadipic acid,C6H11NO4,161.068809,33.0,0.55,False
+RPLC_170,Mix_F,2-Methylhippuric acid,2-Methylhippuric acid,C10H11NO3,193.073894,149.4,2.49,False
+RPLC_171,Mix_F,L-Alanylglycine,L-Alanylglycine,C5H10N2O3,146.069143,33.0,0.55,False
+RPLC_172,Mix_F,L-glycyl-L-hydroxyproline (Gly-Hyp-OH),L-glycyl-L-hydroxyproline (Gly-Hyp-OH),C7H12N2O4,188.079708,33.0,0.55,False

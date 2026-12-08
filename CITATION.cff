@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+title: "metaLibForge: an evidence-centered workflow for constructing in-house LC-MS/MS metabolomics libraries"
+message: "If you use metaLibForge in your research, please cite the software and accompanying manuscript."
+type: software
+version: 0.1.0
+license: MIT
+repository-code: "https://github.com/mzlab-research/MetaLibForge"
+url: "https://github.com/mzlab-research/MetaLibForge"
+authors:
+  - family-names: Mei
+    given-names: Zhanlong
+    email: meizhanlong@genomics.cn
+    affiliation: "BGI, Shenzhen 518083, Guangdong Province, China"
+  - family-names: Liu
+    given-names: Maiqi
+    affiliation: "BGI, Shenzhen 518083, Guangdong Province, China"
+  - family-names: Lin
+    given-names: Xun
+    affiliation: "BGI, Shenzhen 518083, Guangdong Province, China"
+  - family-names: Chen
+    given-names: Lingyun
+    affiliation: "BGI, Shenzhen 518083, Guangdong Province, China"
+  - family-names: Xu
+    given-names: Raobo
+    affiliation: "BGI, Shenzhen 518083, Guangdong Province, China"
+  - family-names: Zi
+    given-names: Jin
+    email: zij@genomics.cn
+    affiliation: "BGI, Shenzhen 518083, Guangdong Province, China"
+keywords:
+  - metabolomics
+  - spectral library
+  - LC-MS/MS
+  - retention time calibration
+  - provenance
+  - reproducibility
+  - R Shiny

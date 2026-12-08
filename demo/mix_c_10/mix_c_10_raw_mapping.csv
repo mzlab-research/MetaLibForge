@@ -1,0 +1,41 @@
+raw_file_id,raw_file_name,sample_name,ion_mode,compound_id,compound_name
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Indole-2-carboxylic acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Iberin (3-Methylsulfinylpropyl isothiocyanate)
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Gabapentin
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Hexanoylglycine
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Indole-3-propionic acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Flavone
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Inosine
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,"Glycitein (7,4'-Dihydroxy-6-methoxyisoflavone)"
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Hydroxy Tolbutamide
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,positive,,Eicosapentanoic acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Indole-2-carboxylic acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Iberin (3-Methylsulfinylpropyl isothiocyanate)
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Gabapentin
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Hexanoylglycine
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Indole-3-propionic acid
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Flavone
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Inosine
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,"Glycitein (7,4'-Dihydroxy-6-methoxyisoflavone)"
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Hydroxy Tolbutamide
+,Mix_C_NCE25.mzXML,Mix_C_NCE25,negative,,Eicosapentanoic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Indole-2-carboxylic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Iberin (3-Methylsulfinylpropyl isothiocyanate)
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Gabapentin
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Hexanoylglycine
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Indole-3-propionic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Flavone
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Inosine
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,"Glycitein (7,4'-Dihydroxy-6-methoxyisoflavone)"
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Hydroxy Tolbutamide
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,positive,,Eicosapentanoic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Indole-2-carboxylic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Iberin (3-Methylsulfinylpropyl isothiocyanate)
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Gabapentin
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Hexanoylglycine
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Indole-3-propionic acid
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Flavone
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Inosine
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,"Glycitein (7,4'-Dihydroxy-6-methoxyisoflavone)"
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Hydroxy Tolbutamide
+,Mix_C_NCE50.mzXML,Mix_C_NCE50,negative,,Eicosapentanoic acid

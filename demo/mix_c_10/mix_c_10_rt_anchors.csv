@@ -1,0 +1,6 @@
+order,lab_id,mix,upload_name,reference_rt_min,source_rt_sec,role,notes
+1,RPLC_86,Mix_C,Gabapentin,0.89,53.4,internal standard (RT Processing),Designate as internal standard and enter this value in RT Processing -> Reference RT (leave blank in the compound upload table).
+2,RPLC_84,Mix_C,Iberin (3-Methylsulfinylpropyl isothiocyanate),2.64,158.4,internal standard (RT Processing),Designate as internal standard and enter this value in RT Processing -> Reference RT (leave blank in the compound upload table).
+3,RPLC_83,Mix_C,Indole-2-carboxylic acid,4.49,269.4,internal standard (RT Processing),Designate as internal standard and enter this value in RT Processing -> Reference RT (leave blank in the compound upload table).
+4,RPLC_94,Mix_C,"Glycitein (7,4'-Dihydroxy-6-methoxyisoflavone)",6.62,397.2,internal standard (RT Processing),Designate as internal standard and enter this value in RT Processing -> Reference RT (leave blank in the compound upload table).
+5,RPLC_96,Mix_C,Eicosapentanoic acid,10.25,615.0,internal standard (RT Processing),Designate as internal standard and enter this value in RT Processing -> Reference RT (leave blank in the compound upload table).
