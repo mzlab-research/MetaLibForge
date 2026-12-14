@@ -10,7 +10,7 @@ Complete input tables and pre-exported reference outputs for reproducing the ben
 | `round2_mix_af_raw_mapping.csv` / `.xlsx` | Sample–compound mapping table across all 24 centroided Q Exactive `.mzXML` files (`Mix A–F`, `POS/NEG × NCE 25/50`). |
 | `round2_mix_af_rt_anchors.csv` / `.xlsx` | Eight surrogate internal-standard anchors spanning `0.72–10.25 min` for batch-level RT alignment in **RT Processing**. |
 | `round2_mix_af_compound_index.csv` | Reference compound index with original `Mix A–F` IDs and anchor flags. |
-| `expected_output/` | Pre-exported four-file ZIP contents (`compound_coverage.csv`, `library_entries.csv`, `library.msp`, `library.mgf`) generated directly from the reference project database (`167` compounds; `376` raw exported spectral records across active entries, from which the manuscript benchmark tables exclude 2 superseded post-review rejections to report `195` EIC-accepted active entries / `365` curated spectra). |
+| `expected_output/` | Pre-exported four-file ZIP contents (`compound_coverage.csv`, `library_entries.csv`, `library.msp`, `library.mgf`) generated directly from the reference project database (`167` compounds; `195` active library entries covering `133` compounds; `372` curated spectra: `269` consensus + `103` representative, `189` positive / `183` negative), matching the manuscript and Supporting Information Table S3. |
 
 ## Raw `.mzXML` Files
 

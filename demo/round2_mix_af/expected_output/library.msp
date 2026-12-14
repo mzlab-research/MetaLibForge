@@ -458,12 +458,12 @@ Num Peaks: 10
 151.06143671 100.0000000
 
 Name: 1-Methylimidazoleacetic acid
-DB#: LBE00000015
+DB#: LBE00000386
 Formula: C6H8N2O2
 PrecursorMZ: 141.065881
 Precursor_type: [M+H]+
 Ion_mode: Positive
-Retention_time: 0.600133100426149
+Retention_time: 0.613931249157122
 InChIKey: ZHCKPJGJQOPTLB-UHFFFAOYSA-N
 Collision_energy: 25
 Spectrum_type: representative
@@ -471,27 +471,6 @@ Num Peaks: 3
  95.06037617 152729.28
 141.03392686 18386.38
 141.06584826 60754.92
-
-Name: 1-Methylimidazoleacetic acid
-DB#: LBE00000015
-Formula: C6H8N2O2
-PrecursorMZ: 141.065881
-Precursor_type: [M+H]+
-Ion_mode: Positive
-Retention_time: 0.600133100426149
-InChIKey: ZHCKPJGJQOPTLB-UHFFFAOYSA-N
-Collision_energy: 50
-Spectrum_type: representative
-Num Peaks: 9
- 85.03099823 6550.037
- 95.06034088 118784.016
- 97.03106689 43180.992
-113.02591705 75955.094
-115.04153442 4834.190
-123.02330017 60255.582
-131.03652954 2763.555
-141.03384399 1046233.312
-141.06558228 12678.404
 
 Name: 13-Oxo-9Z,11E-octadecadienoic acid
 DB#: LBE00000207
@@ -669,24 +648,6 @@ Num Peaks: 4
 110.02346896 4636.901
 127.03905541 16469.336
 127.05018670 36102.688
-
-Name: 1H-Imidazole-5-propanoic acid
-DB#: LBE00000020
-Formula: C6H8N2O2
-PrecursorMZ: 141.0659449
-Precursor_type: [M+H]+
-Ion_mode: Positive
-Retention_time: 0.614321456034039
-InChIKey: ZCKYOWGFRHAZIQ-UHFFFAOYSA-N
-Collision_energy: 25
-Spectrum_type: representative
-Num Peaks: 6
- 81.04485249 10387.104
- 95.06034898 6567.530
-123.02322673 2561.027
-123.05529308 70153.094
-141.03391704 243300.406
-141.06577740 30947.264
 
 Name: 1H-Indole-3-propanoic acid
 DB#: LBE00000209
@@ -4210,12 +4171,12 @@ Num Peaks: 7
 129.01943104 3.890912
 
 Name: Coenzyme Q1 (Ubiquinone)
-DB#: LBE00000286
+DB#: LBE00000387
 Formula: C14H18O4
 PrecursorMZ: 249.1132073
 Precursor_type: [M-H]-
 Ion_mode: Negative
-Retention_time: 7.18919015911133
+Retention_time: 7.18683081869164
 InChIKey: 
 Collision_energy: 25
 Spectrum_type: representative
@@ -4229,26 +4190,6 @@ Num Peaks: 9
 248.9958170 37821.594
 249.0776805 5725.293
 249.1132335 119202.578
-
-Name: Coenzyme Q1 (Ubiquinone)
-DB#: LBE00000286
-Formula: C14H18O4
-PrecursorMZ: 249.1132073
-Precursor_type: [M-H]-
-Ion_mode: Negative
-Retention_time: 7.18919015911133
-InChIKey: 
-Collision_energy: 50
-Spectrum_type: representative
-Num Peaks: 8
-108.0216946 9096.845
-116.9957251 6720.672
-134.0374292 13920.337
-163.0762966 12403.841
-178.9925581 6514.729
-182.9874773 5212.167
-228.9892982 30204.830
-248.9958464 6757.360
 
 Name: Coenzyme Q1 (Ubiquinone)
 DB#: LBE00000089
@@ -7732,21 +7673,6 @@ Num Peaks: 5
 138.98027831 6312.993
 150.98044684 6533.384
 214.88337407 3043.066
-
-Name: Npc283221
-DB#: LBE00000166
-Formula: C12H22O11
-PrecursorMZ: 360.1504153
-Precursor_type: [M+NH4]+
-Ion_mode: Positive
-Retention_time: 8.69356484790041
-InChIKey: VCWMRQDBPZKXKG-ZNVDUFQESA-N
-Collision_energy: 25
-Spectrum_type: representative
-Num Peaks: 3
-360.1416016 119043.54
-360.2430115 25332.84
-360.3373718 13926.83
 
 Name: Nw-Acetylhistamine
 DB#: LBE00000168
