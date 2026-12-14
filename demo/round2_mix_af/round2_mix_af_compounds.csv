@@ -67,7 +67,7 @@ L-Tryptophanamide,standards,C11H13N3O,203.1059,,,,,,,,,,,,,,,,,,,,Mix_B; RPLC_65
 Mannoheptulopyranose (Mannoheptulose),standards,C7H14O7,210.074,,,,,,,,,,,,,,,,,,,,Mix_B; RPLC_66; source RT=275.4 sec (4.5900 min).
 N-Acetyl-D-glucosamine,standards,C8H15NO6,221.0899,,,,,,,,,,,,,,,,,,,,Mix_B; RPLC_67; source RT=34.8 sec (0.5800 min).
 L-Carnosine,standards,C9H14N4O3,226.1066,,,,,,,,,,,,,,,,,,,,Mix_B; RPLC_68; source RT=33 sec (0.5500 min).
-Resveratrol,standards,C14H12O3,228.0786,,,,,,,,,,,,,,,,,,,,Mix_B; RPLC_69; source RT=325.8 sec (5.4300 min). RT-processing anchor; fill Reference RT 5.43 min on RT Processing page.
+Resveratrol,standards,C14H12O3,228.0786,,,,,,,,,,,,,,,,,,,,Mix_B; RPLC_69; source RT=325.8 sec (5.4300 min). RT-processing anchor; fill Reference RT 5.23 min on RT Processing page.
 5-Methyluridine,standards,C10H14N2O6,258.0852,,,,,,,,,,,,,,,,,,,,Mix_B; RPLC_70; source RT=49.8 sec (0.8300 min).
 8-Hydroxyadenosine,standards,C10H13N5O5,283.0917,,,,,,,,,,,,,,,,,,,,Mix_B; RPLC_71; source RT=110.4 sec (1.8400 min).
 AMP (Adenosine 5'-monophosphate),standards,C10H14N5O7P,347.0631,,,,,,,,,,,,,,,,,,,,Mix_B; RPLC_72; source RT=43.2 sec (0.7200 min).
