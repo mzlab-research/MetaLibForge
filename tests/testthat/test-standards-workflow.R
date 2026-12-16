@@ -21,7 +21,7 @@ testthat::test_that("migration 002 creates persistent Standards workflow tables 
 testthat::test_that("CSV import is copied, staged, portable and does not lock the method", {
   parent <- new_test_parent()
   snapshot <- create_project(parent, "Standards CSV", ion_modes = "positive")
-  source <- file.path(project_test_root, "demo", "standards_upload_demo.csv")
+  source <- file.path(project_test_root, "demo", "mix_c_10", "mix_c_10_compounds.csv")
 
   batch <- create_standard_import_batch(
     snapshot$root, source, source_file_name = "my standards.csv",
@@ -31,13 +31,13 @@ testthat::test_that("CSV import is copied, staged, portable and does not lock th
   copied <- file.path(snapshot$root, row$source_relative_path[[1L]])
   testthat::expect_true(file.exists(copied))
   testthat::expect_match(row$source_relative_path[[1L]], "^imports/standards/BAT[0-9]{6}/original/")
-  testthat::expect_identical(nrow(batch$rows), 23L)
+  testthat::expect_identical(nrow(batch$rows), 10L)
   testthat::expect_true(all(grepl("^IMP[0-9]{6}$", batch$rows$import_row_id)))
   testthat::expect_identical(row$source_checksum_sha256[[1L]], digest::digest(file = source, algo = "sha256"))
 
   reopened <- open_project(snapshot$root)
   resumed <- get_standard_import_batch(reopened$root, row$batch_id[[1L]])
-  testthat::expect_identical(nrow(resumed$rows), 23L)
+  testthat::expect_identical(nrow(resumed$rows), 10L)
   testthat::expect_identical(reopened$project$method_locked[[1L]], 0L)
   testthat::expect_identical(reopened$counts$compounds, 0)
   testthat::expect_identical(reopened$counts$standards, 0)
@@ -54,10 +54,10 @@ testthat::test_that("CSV import is copied, staged, portable and does not lock th
 
 testthat::test_that("Excel standards sheet is parsed as text and matches the demo schema", {
   testthat::skip_if_not_installed("readxl")
-  source <- file.path(project_test_root, "demo", "standards_upload_demo.xlsx")
+  source <- file.path(project_test_root, "demo", "mix_c_10", "mix_c_10_compounds.xlsx")
   parsed <- read_standard_upload(source)
-  testthat::expect_identical(parsed$sheet_name, "compounds")
-  testthat::expect_identical(parsed$row_count, 23L)
+  testthat::expect_identical(parsed$sheet_name, "standards")
+  testthat::expect_identical(parsed$row_count, 10L)
   testthat::expect_identical(names(parsed$data), standards_template_fields())
   testthat::expect_true(all(!is.na(parsed$data$name) & nzchar(trimws(parsed$data$name))))
 })
@@ -289,7 +289,8 @@ testthat::test_that("Enrich banner includes a Continue to Review action after th
 testthat::test_that("Validate UI exposes sortable issue workflow and routing guidance", {
   parent <- new_test_parent()
   snapshot <- create_project(parent, "Validate UI", ion_modes = "positive")
-  source <- file.path(project_test_root, "demo", "standards_upload_demo.csv")
+  source <- tempfile(fileext = ".csv")
+  utils::write.csv(data.frame(name = c("Caffeine", "Dopamine hydrochloride"), stringsAsFactors = FALSE), source, row.names = FALSE, na = "")
   batch <- create_standard_import_batch(snapshot$root, source)
   batch_id <- batch$batch$batch_id[[1L]]
   validate_standard_import_batch(snapshot$root, batch_id)

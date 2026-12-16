@@ -16,9 +16,6 @@ Complete reproduction pack for the manuscript case study (`Mix A–F`):
 - `round2_mix_af_rt_anchors.csv` / `.xlsx`: 8 surrogate internal-standard anchors (`0.72–10.25 min`).
 - `expected_output/`: pre-exported four-file library bundle (`compound_coverage.csv`, `library_entries.csv`, `library.msp`, `library.mgf`).
 
-## 3. Standalone Schema Test (`standards_upload_demo.csv` / `.xlsx`)
-- A 23-row sample upload conforming to the fixed 24-column standard template (`inst/templates/standards_upload_template.csv` / `.xlsx`) for testing the 5-step **Compounds** wizard.
-
 ## 24-Column Upload Template Specification
 
 Only `name` is required; all other columns are optional:

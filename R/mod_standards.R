@@ -292,9 +292,9 @@ mod_standards_server <- function(id, current_project, refresh_project = NULL) {
     )
 
     output$download_demo <- shiny::downloadHandler(
-      filename = function() "standards_upload_demo.xlsx",
+      filename = function() "mix_c_10_compounds.xlsx",
       content = function(file) {
-        source <- file.path(getOption("mlb.app_root"), "demo", "standards_upload_demo.xlsx")
+        source <- file.path(getOption("mlb.app_root"), "demo", "mix_c_10", "mix_c_10_compounds.xlsx")
         if (!file.copy(source, file, overwrite = TRUE)) stop("Cannot generate the Demo download.", call. = FALSE)
       }
     )

@@ -11,7 +11,7 @@ testthat::test_that("compound template and demo have the 24-column schema", {
     check.names = FALSE, stringsAsFactors = FALSE
   )
   demo <- utils::read.csv(
-    file.path(project_test_root, "demo", "standards_upload_demo.csv"),
+    file.path(project_test_root, "demo", "mix_c_10", "mix_c_10_compounds.csv"),
     check.names = FALSE, stringsAsFactors = FALSE, na.strings = ""
   )
   testthat::expect_identical(names(template), expected_fields)
