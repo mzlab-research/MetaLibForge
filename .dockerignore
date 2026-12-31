@@ -1,0 +1,13 @@
+.git
+.gitignore
+.Rhistory
+.RData
+.Ruserdata
+.DS_Store
+.Rproj.user/
+app_data/
+renv/library/
+tests/testthat/_snaps/
+demo/database_construction/
+Dockerfile
+.dockerignore

@@ -41,6 +41,26 @@ Rscript -e 'shiny::runApp(".")'
 ```
 Open the URL printed in the R console (typically `http://127.0.0.1:<port>`) in your browser.
 
+### Alternative: Run with Docker
+
+Build the image (locks R 4.4.1, Bioconductor 3.19, JDK for `rJava`/`rcdk`, and `renv.lock` dependencies):
+
+```bash
+docker build -t metalibforge:0.1.0 .
+```
+
+Run the container with `app_data` mounted for project persistence:
+
+```bash
+# Linux / macOS
+docker run -d --name metalibforge -p 3838:3838 -v "$(pwd)/app_data:/app/app_data" metalibforge:0.1.0
+
+# Windows PowerShell
+docker run -d --name metalibforge -p 3838:3838 -v "${PWD}\app_data:/app/app_data" metalibforge:0.1.0
+```
+
+Then open `http://127.0.0.1:3838/` in your browser. The container binds to `0.0.0.0:3838` by default (override with `SHINY_HOST` / `APP_PORT`).
+
 ---
 
 ## Quick Start: 5-Minute Demo (10 Metabolites)

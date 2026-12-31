@@ -38,6 +38,7 @@ Imports:
     RMassBank,
     RSQLite,
     shiny,
+    shinycssloaders,
     xcms,
     yaml
 Suggests:
